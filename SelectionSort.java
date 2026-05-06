@@ -1,7 +1,7 @@
 import java.util.*; 
 
 public class SelectionSort{
-    void Sort(int arr[]){
+    void sort(int arr[]){
         int n = arr.length;
 
         for(i=0; i<n-1; i++){
@@ -34,6 +34,21 @@ public class SelectionSort{
 
         System.out.println("Enter the number of elements "); 
         int n = s.nextInt(); 
+
+        System.out.println("Enter the elements of the array"); 
+        for(int i = 0; i<n; i++){
+            arr[i] = s.nextInt(); 
+        }
+
+
+        SelectionSort ob = new SelectionSort(); 
+
+        ob.sort(arr[i]);
+
+        System.out.println("Sorted array");
+        ob.printArray(arr[i]);
+
+
     }
 
 
